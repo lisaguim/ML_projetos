@@ -6,6 +6,8 @@ Projeto de aprendizado supervisionado para estimar o valor mediano de imóveis n
 
 A variável-alvo é median_house_value; o modelo é treinado com dados do censo disponíveis em housing.csv.
 
+Dataset: foi utilizado o conjunto Housing do repositório ageron/handson-ml2.
+
 ## 2. Estrutura dos dados e preparação
 
 - Separação entre atributos e variável-alvo:
