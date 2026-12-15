@@ -1,4 +1,4 @@
-# ML_projetos — Estudos Práticos de Machine Learning
+# Estudos Práticos de Machine Learning
 
 Repositório dedicado aos meus projetos, experimentos e anotações práticas baseados no livro **Mãos à Obra: Aprendizado de Máquina** (*Hands-On Machine Learning*, O'Reilly).
 
@@ -12,8 +12,8 @@ Cada subpasta corresponde a um projeto ou estudo de caso específico, cobrindo d
 
 | Subpasta | Tema / Problema | Técnicas e Modelos | Status |
 | :--- | :--- | :--- | :--- |
-| [01-Housing-Regressão](./caminho-da-pasta) | Previsão de preços de imóveis (Regressão) | `RandomForestRegressor`, `GridSearchCV`, pipelines | ✅ Concluído |
-| [03-MNIST-Classificacão](./03-MNIST-classificacao) | Classificação Binária e Multiclasse de Dígitos Manuscritos com Visão Computacional (MNIST) | `SGDClassifier`, `RandomForestClassifier`, métricas | 🚧 Em andamento |
+| [01-Housing-Regressão](./caminho-da-pasta) | Previsão de preços de imóveis (Regressão) | `RandomForestRegressor`, Pipelines, Validação Cruzada, `GridSearchCV` (RMSE) | ✅ Concluído |
+| [03-MNIST-Classificacão](./03-MNIST-classificacao) | Classificação Binária e Multiclasse de Dígitos Manuscritos com Visão Computacional (MNIST) | `SGDClassifier`, `RandomForestClassifier`, Matriz de Confusão, Precisão, *Recall*, F1-Score, ROC/AUC | 🚧 Em andamento |
 
 ## Stack Principal
 - **Linguagem:** Python
