@@ -1,12 +1,12 @@
-# 03 - Classificação com MNIST
+# Classificação Binária e Multiclasse de imagem com MNIST
 
-## Status do Projeto
+## 1. Status do Projeto
 
 > **Em andamento — projeto de estudo.**
 >
 > Este repositório contém exercícios e experimentos em desenvolvimento. Parte do conteúdo já foi implementado no notebook, mas métricas finais, comparação completa entre modelos e documentação dos resultados ainda estão em construção.
 
-## Objetivo e Contexto
+## 2. Objetivo e Contexto
 
 Este projeto tem como objetivo estudar problemas de **classificação binária e multiclasse** usando o conjunto de dados de dígitos MNIST.
 
@@ -22,9 +22,7 @@ Os principais temas planejados ou em desenvolvimento são:
 - iniciar experimentos de classificação multiclasse com `SVC`, estratégia One-vs-Rest e `SGDClassifier`;
 - estudar o efeito da padronização dos atributos em modelos multiclasse.
 
-Este é um projeto educacional e não há métricas finais consolidadas neste README enquanto os experimentos não estiverem concluídos e validados.
-
-## Estrutura do Repositório
+## 3. Estrutura do Repositório
 
 ```text
 03-MNIST-classificacao/
