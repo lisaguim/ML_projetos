@@ -2,9 +2,7 @@
 
 Repositório dedicado aos meus projetos, experimentos e anotações práticas baseados no livro **Mãos à Obra: Aprendizado de Máquina** (*Hands-On Machine Learning*, O'Reilly).
 
-Além de acompanhar os exemplos do livro Mãos à Obra: Aprendizado de Máquina, deixe explícito que dentro de cada subpasta de projeto eu também desenvolvo testes próprios, variações de código e exercícios pessoais para fixar os conceitos e explorar diferentes abordagens, modelos e métricas.
-
-Reflita isso tanto na seção Apresentação do Repositório quanto na descrição da Estrutura interna de cada projeto (mostrando que cada pasta pode conter os notebooks/scripts base do capítulo e arquivos/seções dedicados a exercícios e experimentos autorais).
+Além de acompanhar os exemplos do livro Mãos à Obra: Aprendizado de Máquina, deixo explícito que dentro de cada subpasta de projeto eu também desenvolvo testes próprios, variações de código e exercícios pessoais para fixar os conceitos e explorar diferentes abordagens, modelos e métricas.
 
 Cada subpasta corresponde a um projeto ou estudo de caso específico, cobrindo desde a preparação e exploração de dados até o treinamento, ajuste de hiperparâmetros e avaliação de modelos.
 
