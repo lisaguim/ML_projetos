@@ -11,7 +11,9 @@ Cada subpasta corresponde a um projeto ou estudo de caso específico, cobrindo d
 | Subpasta | Tema / Problema | Técnicas e Modelos | Status |
 | :--- | :--- | :--- | :--- |
 | [01-Housing-Regressão](./caminho-da-pasta) | Previsão de preços de imóveis (Regressão) | `RandomForestRegressor`, Pipelines, Validação Cruzada, `GridSearchCV` (RMSE) | ✅ Concluído |
-| [03-MNIST-Classificacão](./03-MNIST-classificacao) | Classificação Binária e Multiclasse de Dígitos Manuscritos com Visão Computacional (MNIST) | `SGDClassifier`, `RandomForestClassifier`, Matriz de Confusão, Precisão, *Recall*, F1-Score, ROC/AUC | 🚧 Em andamento |
+| [03-MNIST-Classificacão](./03-MNIST-classificacao) | Classificação Binária e Multiclasse de Dígitos Manuscritos com Visão Computacional (MNIST) | `SGDClassifier`, `RandomForestClassifier`, Matriz de Confusão, Precisão, *Recall*, F1-Score, ROC/AUC | ✅ Concluído |
+
+<!--🚧 Em andamento -->
 
 ## Stack Principal
 - **Linguagem:** Python
